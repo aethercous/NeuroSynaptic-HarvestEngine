@@ -1,4 +1,4 @@
-# NeuroSynaptic-HarvestEngine
+# agentic-ai-lead-scraper
 
 AI web harvest agent: fetch → extract → LLM-structured JSON.
 

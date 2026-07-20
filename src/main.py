@@ -9,7 +9,7 @@ from rich import print
 from .agent import structure_page
 from .scraper import extract_text, fetch_html
 
-app = typer.Typer(help="NeuroSynaptic-HarvestEngine CLI")
+app = typer.Typer(help="agentic-ai-lead-scraper CLI")
 
 
 @app.command()

@@ -5,4 +5,4 @@ load_dotenv()
 
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
-USER_AGENT = os.getenv("HARVEST_USER_AGENT", "NeuroSynaptic-HarvestEngine/1.0")
+USER_AGENT = os.getenv("HARVEST_USER_AGENT", "agentic-ai-lead-scraper/1.0")

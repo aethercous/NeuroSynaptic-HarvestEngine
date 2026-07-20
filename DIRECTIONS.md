@@ -1,4 +1,4 @@
-# Directions — NeuroSynaptic-HarvestEngine
+# Directions — agentic-ai-lead-scraper
 
 ## What this is
 An AI-powered web harvest agent. It fetches a URL, extracts clean text, then uses an LLM to structure facts, entities, and a summary.
